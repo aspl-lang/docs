@@ -16,19 +16,19 @@ method compile(ParserResult result) returns CompilationResult
 ```
 
 ## <sub>class</sub> aspl.compiler.backend.bytecode.ByteList
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:7:1
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:6:1
 ### <sub>property</sub> bytes
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:10:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:9:5
 ```aspl
 property list<byte> bytes
 ```
 ### <sub>property</sub> length
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:12:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:11:5
 ```aspl
 property int length
 ```
 ### <sub>method</sub> add
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:19:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ByteList.aspl:18:5
 ```aspl
 method add(any value, IntType type = IntType.Int) returns self
 ```
@@ -41,10 +41,10 @@ Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/Byteco
 method encode(Node node, bool standalone = false) returns ByteList
 ```
 
-## <sub>class</sub> aspl.compiler.backend.bytecode.ail.AILBytecodeBackend
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ail/AILBytecodeBackend.aspl:17:1
+## <sub>class</sub> aspl.compiler.backend.bytecode.ail.AILBackend
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ail/AILBackend.aspl:17:1
 ### <sub>method</sub> compile
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ail/AILBytecodeBackend.aspl:25:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ail/AILBackend.aspl:25:5
 ```aspl
 method compile(ParserResult result) returns CompilationResult
 ```
@@ -53,22 +53,6 @@ method compile(ParserResult result) returns CompilationResult
 Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ail/TypeUtils.aspl:3:1
 ### <sub>method</sub> shortName
 Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/ail/TypeUtils.aspl:7:5
-```aspl
-method shortName(string s) returns string
-```
-
-## <sub>class</sub> aspl.compiler.backend.bytecode.twail.TreeWalkingAILBytecodeBackend
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/twail/TreeWalkingAILBytecodeBackend.aspl:17:1
-### <sub>method</sub> compile
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/twail/TreeWalkingAILBytecodeBackend.aspl:23:5
-```aspl
-method compile(ParserResult result) returns CompilationResult
-```
-
-## <sub>class</sub> aspl.compiler.backend.bytecode.twail.TypeUtils
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/twail/TypeUtils.aspl:3:1
-### <sub>method</sub> shortName
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/backend/bytecode/twail/TypeUtils.aspl:7:5
 ```aspl
 method shortName(string s) returns string
 ```
@@ -1532,34 +1516,34 @@ method construct(string identifier, list<Parameter> parameters, Types returnType
 ```
 
 ## <sub>class</sub> aspl.parser.lexer.Lexer
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:12:1
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:8:1
 ### <sub>property</sub> cache
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:17:2
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:13:2
 ```aspl
 property map<string, TokenList> cache
 ```
 ### <sub>property</sub> column
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:30:2
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:26:2
 ```aspl
 property int column
 ```
 ### <sub>method</sub> lex
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:45:2
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:41:2
 ```aspl
 method lex() returns list<Token>
 ```
 ### <sub>method</sub> forward
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:64:2
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:60:2
 ```aspl
 method forward(int amount)
 ```
 ### <sub>method</sub> newline
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:70:2
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:66:2
 ```aspl
 method newline()
 ```
 ### <sub>method</sub> lexToken
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:76:2
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/lexer/Lexer.aspl:72:2
 ```aspl
 method lexToken() returns Token?
 ```
@@ -2330,7 +2314,7 @@ Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/ParseMode.aspl:2:1
 ```
 
 ## <sub>function</sub> aspl.compiler.compile
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/main.aspl:37:1
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/compiler/main.aspl:36:1
 ```aspl
 function compile(string main) returns CompilationResult
 ```
