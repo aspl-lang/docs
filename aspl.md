@@ -1494,15 +1494,15 @@ method init()
 ### <sub>method</sub> register
 Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/functions/Function.aspl:52:5
 ```aspl
-method register(Location? location)
+method register(Parser? parser, Location? location, bool preRegister)
 ```
 ### <sub>method</sub> exists
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/functions/Function.aspl:63:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/functions/Function.aspl:72:5
 ```aspl
 method exists(string identifier) returns bool
 ```
 ### <sub>method</sub> get
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/functions/Function.aspl:69:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/functions/Function.aspl:78:5
 ```aspl
 method get(string identifier) returns Function
 ```
@@ -1639,32 +1639,32 @@ method init()
 ### <sub>method</sub> register
 Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:96:5
 ```aspl
-method register(Location? location)
+method register(Parser? parser, Location? location, bool preRegister)
 ```
 ### <sub>method</sub> exists
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:112:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:118:5
 ```aspl
 method exists(Type type, string name, bool checkParents = true) returns bool
 ```
 ### <sub>method</sub> get
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:135:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:141:5
 ```aspl
 method get(Type type, string name) returns Method
 ```
 ### <sub>method</sub> getAllFor
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:158:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:164:5
 ```aspl
 method getAllFor(Type type) returns list<Method>
 ```
 ### <sub>method</sub> withType
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:190:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:196:5
 ```aspl
 method withType(Type type) returns Method
 
     metho
 ```
 ### <sub>method</sub> createMethodFromAny
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:198:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/methods/Method.aspl:204:5
 ```aspl
 method createMethodFromAny(Type type, string name) returns Method
 ```
@@ -1895,22 +1895,22 @@ method construct(string identifier, int tokenCount, Location? location)
 ## <sub>class</sub> aspl.parser.utils.IdentifierUtils
 Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:6:1
 ### <sub>method</sub> handleTypeIdentifier
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:17:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:28:5
 ```aspl
 method handleTypeIdentifier(string identifier, Parser? parser = null) returns string
 ```
 ### <sub>method</sub> handleFunctionIdentifier
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:79:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:90:5
 ```aspl
 method handleFunctionIdentifier(Parser parser, string identifier) returns string
 ```
 ### <sub>method</sub> lowerNamespaceInIdentifier
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:97:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:108:5
 ```aspl
 method lowerNamespaceInIdentifier(string identifier) returns string
 ```
 ### <sub>method</sub> relativeToAbsoluteIdentifier
-Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:116:5
+Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/IdentifierUtils.aspl:127:5
 ```aspl
 method relativeToAbsoluteIdentifier(Parser parser, string identifier) returns string
 ```
