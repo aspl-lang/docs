@@ -1837,7 +1837,7 @@ method getAllAbstractMethods(Class c) returns list<string>
 ### <sub>method</sub> isParent
 Source: /home/runner/work/aspl/aspl/stdlib/aspl/parser/utils/ClassUtils.aspl:113:5
 ```aspl
-method isParent(Class child, Class parent) returns bool
+method isParent(Class child, Class parent_) returns bool
 ```
 
 ## <sub>class</sub> aspl.parser.utils.DirectoryUtils
